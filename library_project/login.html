@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Store | Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="login.html">Login</a>
+        <a href="signup.html">Sign Up</a>
+    </nav>
+
+    <div class="container">
+        <h2>Member Login</h2>
+        <form id="login-form">
+            <input type="text" id="login-user" placeholder="Username" autocomplete="username" required><br><br>
+            <input type="password" id="login-pass" placeholder="Password" autocomplete="current-password" required><br><br>
+            <button type="submit">Login</button>
+        </form>
+        <div class="auth-footer">
+            <p>New to the store? <a href="signup.html">Create an account here</a></p>
+        </div>
+        <p id="login-msg"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

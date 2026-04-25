@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop | Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="#" id="logout-link">Logout</a>
+    </nav>
+
+    <div class="container">
+        <section id="cart-section">
+            <h3>Cart 🛒: $<span id="cart-total">0.00</span></h3>
+            <ul id="cart-list"></ul>
+            <button type="button" onclick="checkout()">Checkout</button>
+        </section>
+
+        <div id="api-data-container"></div>
+
+        <section id="admin-section" style="display:none;">
+            <h3>Admin: Add Book</h3>
+            <form id="add-book-form">
+                <input type="text" id="new-book-name" placeholder="Title" required>
+                <input type="number" id="new-book-price" placeholder="Price" required>
+                <input type="text" id="new-book-desc" placeholder="Desc" required>
+                <input type="text" id="new-book-img" placeholder="Image URL" required>
+                <button type="submit">Save Book</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>Contact: ahmedhatem.swe@gmail.com</p>
+        <p>123 Library Lane, Booktown</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

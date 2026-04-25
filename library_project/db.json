@@ -1,0 +1,136 @@
+{
+  "products": [
+    {
+      "name": "atomic habits",
+      "price": 20,
+      "description": "self help",
+      "img": "https://m.media-amazon.com/images/I/81kg51XRc1L._SL1500_.jpg",
+      "id": "Q93_g7emydk"
+    },
+    {
+      "name": "game of thrones",
+      "price": 200,
+      "img": "https://m.media-amazon.com/images/I/71Jzezm8CBL._SL1200_.jpg",
+      "id": "i1YzXl-mKow"
+    },
+    {
+      "name": "game of thrones",
+      "price": 200,
+      "img": "https://m.media-amazon.com/images/I/71Jzezm8CBL._SL1200_.jpg",
+      "id": "igumknUC3H0"
+    },
+    {
+      "name": "game of thrones",
+      "price": 200,
+      "img": "https://m.media-amazon.com/images/I/71Jzezm8CBL._SL1200_.jpg",
+      "id": "5RDEX2dsyNE"
+    },
+    {
+      "name": "game of thrones",
+      "price": 200,
+      "img": "https://m.media-amazon.com/images/I/71Jzezm8CBL._SL1200_.jpg",
+      "id": "2fm3Qb2SIDA"
+    },
+    {
+      "name": "game of thrones",
+      "price": 200,
+      "img": "https://m.media-amazon.com/images/I/71Jzezm8CBL._SL1200_.jpg",
+      "id": "beM3cxX0IlQ"
+    },
+    {
+      "name": "game of thrones",
+      "price": 200,
+      "img": "https://m.media-amazon.com/images/I/71Jzezm8CBL._SL1200_.jpg",
+      "id": "ctJZs8P31r0"
+    },
+    {
+      "name": "game of thrones",
+      "price": 200,
+      "img": "https://m.media-amazon.com/images/I/71Jzezm8CBL._SL1200_.jpg",
+      "id": "NPj_-Y9oIOQ"
+    },
+    {
+      "name": "game of thrones",
+      "price": 200,
+      "img": "https://m.media-amazon.com/images/I/71Jzezm8CBL._SL1200_.jpg",
+      "id": "7IzzTSgyhbQ"
+    }
+  ],
+  "users": [
+    {
+      "username": "admin",
+      "password": "123",
+      "role": "admin",
+      "id": "xS7ns-_WhEU"
+    },
+    {
+      "username": "user1",
+      "password": "123",
+      "role": "user",
+      "id": "FOCx2u6JADU"
+    },
+    {
+      "username": "ahmed",
+      "password": "hatem",
+      "role": "user",
+      "id": "lFfZ7i97TX4"
+    }
+  ],
+  "orders": [
+    {
+      "customer": "ahmed hatem",
+      "address": "13th st",
+      "items": [
+        {
+          "name": "atomic habits",
+          "price": 20
+        },
+        {
+          "name": "linux bible",
+          "price": 50
+        },
+        {
+          "name": "atomic habits",
+          "price": 20
+        }
+      ],
+      "total": "90.00",
+      "date": "4/25/2026, 11:00:33 AM",
+      "id": "EjCWJNVILiI"
+    },
+    {
+      "customer": "ahmed",
+      "address": "13 st",
+      "items": [
+        {
+          "name": "atomic habits",
+          "price": 20
+        },
+        {
+          "name": "linux bible",
+          "price": 50
+        }
+      ],
+      "total": "70.00",
+      "date": "4/25/2026, 12:36:35 PM",
+      "id": "6Xduj-ifPZE"
+    }
+  ],
+  "inquiries": [
+    {
+      "name": "ahmed",
+      "email": "2@gmail.com",
+      "message": "1",
+      "date": "4/25/2026, 12:28:42 PM",
+      "id": "G--WTvJ4aNA"
+    },
+    {
+      "name": "ahmed",
+      "email": "2@gmail.com",
+      "message": "mazen 3rs",
+      "date": "4/25/2026, 12:37:40 PM",
+      "id": "ITPPOSWIDVU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

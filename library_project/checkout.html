@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout | Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Shipping Address</h2>
+        <form id="address-form">
+            <input type="text" id="cust-name" placeholder="Full Name" required>
+            <input type="text" id="cust-phone" placeholder="Phone Number" required>
+            <textarea id="cust-address" placeholder="Full Shipping Address" required></textarea>
+            <div id="order-summary">
+                <h3>Order Summary</h3>
+                <p>Total Items: <span id="summary-count">0</span></p>
+                <p>Total Price: $<span id="summary-total">0.00</span></p>
+            </div>
+
+            <button type="submit">Place Order</button>
+            <button type="button" onclick="window.location.href='products.html'">Cancel</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
